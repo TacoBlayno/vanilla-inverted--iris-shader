@@ -1,0 +1,5 @@
+option.invertX = Invert Horizontal
+option.invertY = Invert Vertical
+option.invertR = Invert Red
+option.invertG = Invert Green
+option.invertB = Invert Blue
